@@ -36,4 +36,5 @@ DB_PREFIX       =
 ```
 
 **Les champs (PREFIX_URI|DB_HOST|DB_NAME|DB_USER|DB_PASS) doivent être changés pour un bon fonctionnement du site internet.**
+
 **Ensuite le champ (SALT) doit être changé (22 caractères exactement).**
