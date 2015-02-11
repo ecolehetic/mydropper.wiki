@@ -7,8 +7,6 @@ GET /home  = APP\CONTROLLERS\IndexController->index
 
 Faites le controller dans App\Controllers
 ```php
-<?php
-
 namespace APP\CONTROLLERS;
 
 /**
