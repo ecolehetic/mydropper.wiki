@@ -25,8 +25,6 @@ class IndexController extends BaseController
 
 Si une méthode est égal à une vue pour le SEO vous pouvez ajouter le titre / description de la page dans App\Config\seo.php
 ```php
-<?php
-
 return [
     'index' => [ // Nom du Controller
         'index' => [ // Nom de la méthode
