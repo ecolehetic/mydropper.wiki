@@ -64,7 +64,11 @@ Retournes les catégories et stores de l'utilisateur.
 
 # POST /api/trackstore
 A chaque DragAndDrop, faite un appel à cette fonction pour agrémenter l'historique de l'utilisateur.
+_Cette fonction ne retourne seulement si il y a eu une erreur._
 
 `Paramètres d'entrée :`
 - (int) user_id
 - (string) token_id
+- (int) store_id
+- (string) on_url
+- (string) full_url
