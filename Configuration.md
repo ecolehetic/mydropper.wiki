@@ -7,7 +7,6 @@ Vous avez à votre disposition un fichier de configuration dans App\Config\confi
 
 ENCODING        = utf-8
 DEBUG           = 3
-AUTOLOAD        = ./
 SALT            = CaVcNkTV76a7h2hu732BP2
 
 ORGANIZE_UPLOAD = true
