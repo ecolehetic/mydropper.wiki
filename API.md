@@ -27,5 +27,44 @@ Permet de connecter l'utilisateur et d'avoir le TOKEN pour pouvoir utiliser l'AP
 # POST /api/stores
 Retournes les catégories et stores de l'utilisateur.
 
+`Paramètres d'entrée :`
+- (int) user_id
+- (string) token_id
+
+```json
+{
+    "category_id": "37",
+    "category_label": "TrackingTest",
+    "stores": [
+      {
+        "store_id": "78",
+        "store_label": "test",
+        "store_description": "testTracking",
+        "store_active": "1",
+        "store_shorter": "0"
+      },
+      {
+        "store_id": "79",
+        "store_label": "test",
+        "store_description": "testTracking",
+        "store_active": "1",
+        "store_shorter": "0"
+      },
+      {
+        "store_id": "86",
+        "store_label": "Portfolio",
+        "store_description": "http:\/\/mathieuletyrant.com",
+        "store_active": "1",
+        "store_shorter": "1",
+        "store_url_shorter": "http:\/\/mydropper.mathieuletyrant.com\/url\/02259"
+      }
+    ]
+  }
+```
+
 # POST /api/trackstore
 A chaque DragAndDrop, faite un appel à cette fonction pour agrémenter l'historique de l'utilisateur.
+
+`Paramètres d'entrée :`
+- (int) user_id
+- (string) token_id
