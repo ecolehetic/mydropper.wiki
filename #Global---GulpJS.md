@@ -4,7 +4,7 @@
 
 ## A quoi ça sert ?
 
-GulpJS est un automatiser de tâche, dans notre cas il permet de compiler le CoffeeScript automatiquement.
+GulpJS est un automatiser de tâche.
 
 ## Pré-requis :
 
