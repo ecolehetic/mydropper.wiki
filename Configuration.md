@@ -2,45 +2,84 @@
 
 Vous avez à votre disposition un fichier de configuration dans App\Config\config.ini
 
+### Instructions :
+
+* Choisir le mode (MODE), suivant le mode la DB et le SALT change
+* Modifier le (PREFIX_URI), utilisé pour l'organisation du dossier views
+
+**Ensuite le champ (SALT) doit être changé (22 caractères exactement).**
+
 ```ini
 [globals]
 
+# GLOBAL
+# MODE (DEV / PROD / LOCAL)
+MODE                        = DEV
 ENCODING                    = utf-8
-DEBUG                       = 0
-SALT                        = CaVcNkTV76a7h2hu732BP2
-PUSHBULLET_API_KEY          =
+DEBUG                       = 3
+SALT_DEV                    = CaVcNkTV76a7h2hu732BP2
+SALT_PROD                   = 77xJ7xZLG8hmh4v4h78JSD
+SALT_LOCAL                  =
+PUSHBULLET_API_KEY          = hu2RW3HKwL2ga76VKEfwMDEspLIKY2mC
+PREFIX_URI                  = /PHP14/Web
 
+# UPLOAD
 ORGANIZE_UPLOAD             = true
 AVATAR_SIZE                 = 400
 
-PREFIX_URI                  = /
-
+# FOLDERS
 ASSETS                      = assets/
-UI                          = app/Views/
-LOGS                        = app/Logs/
+UI                          = app/views/
+LOGS                        = app/logs/
 CACHE                       = assets/cache/
 
+# TWIG
 TWIG_DEBUG                  = true
 TWIG_AUTORELOAD             = true
 
-DB_DRIVER                   = mysql
-DB_HOST                     = 
-DB_NAME                     =
-DB_USER                     =
-DB_PASS                     =
-DB_PORT                     = 3306
-DB_CHARSET                  = utf8
-DB_COLLATION                = utf8_unicode_ci
-DB_UNIX_SOCKET              =
-DB_PREFIX                   =
+# MYSQL PRODUCTION
+DB_PROD_DRIVER              = mysql
+DB_PROD_HOST                = localhost
+DB_PROD_NAME                = mydropper
+DB_PROD_USER                = mydropper
+DB_PROD_PASS                = s9Xp8f5C
+DB_PROD_PORT                = 3306
+DB_PROD_CHARSET             = utf8
+DB_PROD_COLLATION           = utf8_unicode_ci
+DB_PROD_UNIX_SOCKET         =
+DB_PROD_PREFIX              =
 
+# MYSQL DEV
+DB_DEV_DRIVER               = mysql
+DB_DEV_HOST                 = 195.154.72.212
+DB_DEV_NAME                 = mydropper
+DB_DEV_USER                 = mydropper
+DB_DEV_PASS                 = hetic_myDropper_2015
+DB_DEV_PORT                 = 3306
+DB_DEV_CHARSET              = utf8
+DB_DEV_COLLATION            = utf8_unicode_ci
+DB_DEV_UNIX_SOCKET          =
+DB_DEV_PREFIX               =
+
+# MYSQL LOCAL
+DB_LOCAL_DRIVER             = mysql
+DB_LOCAL_HOST               = localhost
+DB_LOCAL_NAME               = mydropper
+DB_LOCAL_USER               = root
+DB_LOCAL_PASS               = root
+DB_LOCAL_PORT               = 3306
+DB_LOCAL_CHARSET            = utf8
+DB_LOCAL_COLLATION          = utf8_unicode_ci
+DB_LOCAL_UNIX_SOCKET        = '/Applications/MAMP/tmp/mysql/mysql.sock'
+DB_LOCAL_PREFIX             =
+
+# MAIL
 MAIL_HOST                   = smtp.gmail.com
 MAIL_PORT                   = 465
 MAIL_SCHEME                 = ssl
 MAIL_USER                   = servicesmydropper@gmail.com
 MAIL_PASS                   = mydropper
+
+# ERROR PAGE
+ONERROR                     = MyDropper\Controllers\IndexController->error
 ```
-
-**Les champs (PREFIX_URI|DB_HOST|DB_NAME|DB_USER|DB_PASS) doivent être changés pour un bon fonctionnement du site internet.**
-
-**Ensuite le champ (SALT) doit être changé (22 caractères exactement).**
