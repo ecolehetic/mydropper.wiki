@@ -39,10 +39,10 @@ TWIG_AUTORELOAD             = true
 
 # MYSQL PRODUCTION
 DB_PROD_DRIVER              = mysql
-DB_PROD_HOST                = localhost
-DB_PROD_NAME                = mydropper
-DB_PROD_USER                = mydropper
-DB_PROD_PASS                = s9Xp8f5C
+DB_PROD_HOST                =
+DB_PROD_NAME                =
+DB_PROD_USER                =
+DB_PROD_PASS                =
 DB_PROD_PORT                = 3306
 DB_PROD_CHARSET             = utf8
 DB_PROD_COLLATION           = utf8_unicode_ci
@@ -51,10 +51,10 @@ DB_PROD_PREFIX              =
 
 # MYSQL DEV
 DB_DEV_DRIVER               = mysql
-DB_DEV_HOST                 = 195.154.72.212
-DB_DEV_NAME                 = mydropper
-DB_DEV_USER                 = mydropper
-DB_DEV_PASS                 = hetic_myDropper_2015
+DB_DEV_HOST                 = 
+DB_DEV_NAME                 =
+DB_DEV_USER                 =
+DB_DEV_PASS                 =
 DB_DEV_PORT                 = 3306
 DB_DEV_CHARSET              = utf8
 DB_DEV_COLLATION            = utf8_unicode_ci
