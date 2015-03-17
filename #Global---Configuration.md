@@ -17,10 +17,10 @@ Vous avez à votre disposition un fichier de configuration dans App\Config\confi
 MODE                        = DEV
 ENCODING                    = utf-8
 DEBUG                       = 3
-SALT_DEV                    = CaVcNkTV76a7h2hu732BP2
-SALT_PROD                   = 77xJ7xZLG8hmh4v4h78JSD
+SALT_DEV                    =
+SALT_PROD                   =
 SALT_LOCAL                  =
-PUSHBULLET_API_KEY          = hu2RW3HKwL2ga76VKEfwMDEspLIKY2mC
+PUSHBULLET_API_KEY          =
 PREFIX_URI                  = /PHP14/Web
 
 # UPLOAD
