@@ -1,15 +1,15 @@
-![Gulp](http://julienrenaux.fr/wp-content/uploads/2014/05/gulp-860x200.png)
+![Gulp](http://www.tettori.net/wp-content/uploads/2014/08/gulp.png)
 
 # GulpJS
 
 ## A quoi ça sert ?
 
-GulpJS est un automatiser de tâche.
+GulpJS permet d'automatiser différentes taches.
 
 ## Pré-requis :
 
 * [NodeJS](http://nodejs.org)
-* [Npm](https://www.npmjs.org/) (Est installé normalement avec NodeJS)
+* [Npm](https://www.npmjs.org/) (Gestionnaire de paquets de Node)
 
 ## Installation
 
@@ -21,7 +21,8 @@ Dans un premier temps vous devez installer la ligne de commande en global pour �
 npm install -g gulp
 ```
 
-Dans un deuxième temps, vous devez installer les modules 'node' nécessaires pour compiler le CoffeeScript etc.
+Dans un deuxième temps, vous devez installer les modules 'node' nécessaires au bon fonctionnement des différentes tâche définis dans le fichier gulpfile.js.
+
 Donc placez vous dans le dossier du projet et tapez :
 
 ```shell
@@ -34,28 +35,50 @@ Après ça Gulp est enfin prêt à être utiliser.
 
 Voici la liste des commandes disponibles :
 
-```
-gulp watch
-```
-> Permet d'écouter les fichiers, et compile automatiquement tous les fichiers (**Il ne faut pas fermer le terminal mais le laisser tourner, car il y a une tâche de fond qui permet d'écouter et d'exécuter les fonctions.**)
 
+``` shell
+gulp --livereload
 ```
-gulp scss
+> Permet de lancer la tache 'watch' ce qui permet d'écouter tout changement sur les fichiers scss et js et de les compiler. Les changements sont mis a jour via le service LiveReload qui lance un serveur sur le port 4000 de votre ordinateur. 
+
+
+***
+
+
+``` shell
+gulp styles
 ```
 > Compile les fichiers scss 
 
-```shell
-gulp scssadmin
-```
-> Compile les fichiers scss du panel Admin
 
-```
-gulp javascripts
-```
-> Minimifie les fichiers JS
+***
 
-```
+``` shell
 gulp images
 ```
 > Optimise les images
+
+
+***
+
+``` shell
+gulp url
+```
+> Lance chrome sur 127.0.0.1:4000
+
+
+***
+
+``` shell
+gulp server
+```
+> Instancie un server LiveReload sur le port 4000
+
+
+***
+
+``` shell
+gulp dist
+```
+> Minifie, concatène tout les fichiers css / js et optimise toutes les images et créer un dossier 'dist' pret à la mise en production dans le dossier public.
 
